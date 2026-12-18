@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1"> <title>CSS Box Model and Units</title>
+        <style> 
+        html{ font-size:16px } 
+        body{ font-family:Arial; background:#eef2f7; color:#243247; padding:20px } 
+        h1{ text-align:center; color:#245b63 } 
+        .card{ background:white; border:3px solid #3978b9; padding:1rem; margin:1.5rem auto; max-width:80% } .card p{ font-size:1em; line-height:1.5 } 
+        .small{ font-size:.8rem; background:#e4f2e9; padding:10px; background-color: #183B63; color: #FFFF;} 
+        .unit{ width:50%; border:2px dashed #b46b20; padding:10px; margin-top:12px } 
+        .pixel{ height:20px;width: 220px; border:2px dashed #b46b20; padding:10px; margin-top:12px; padding: 10px; } 
+        .em{ font-size:1.2em }
+        .colour{color: chartreuse;}
+        .font {font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;}
+        .resize {font-size: larger;}
+        </style> 
+    </head>
+    <body>
+        <h1>CSS Styling</h1>
+        <div class="card">
+            <p>We can use CSS Styling to make our text <b>bold</b>,<i> italic</i>, <u>underline</u>, <mark>highlight</mark>, <del>strike through</del>, <span class="colour">change colour</span>, <span class="font">change font</span> or <span class="resize">resize</span> etc.</p>
+        </div>
+        <h1>CSS Box Model</h1>
+        <div class="card">
+            <h2>Content, Padding, Border and Margin</h2>
+        <p>The white card has inner padding, a blue border and outer margin.</p>
+        <div class="unit">This box is 50% of its parent width.</div>
+        <p class="small">This text uses rem-based sizing.</p>
+        <p class="pixel">This box has fixed dimensions.</p>
+        <p class="em">This text uses em sizing.</p>
+    </div>
+    </body>
+    </html> 

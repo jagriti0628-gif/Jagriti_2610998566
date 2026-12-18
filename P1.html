@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>Client and Server</title>
+        <style>
+        body{ 
+            font:16px Arial; margin:0; background:#FFFFFF; color:#263445
+        }
+            
+        header,footer{
+             background:#183B63; color:#F8FAFC; text-align:center; padding:16px
+            }
+        main{
+                max-width:760px; margin:24px auto; padding:22px; background:#F3F5F8
+            }
+        .flow{
+            display:flex; justify-content: space-between; align-items:center; gap:12px;
+        }
+        .node{
+            background:#FFFFFF; border:2px solid #E5EAF0; padding:18px; border-radius:8px; flex: 1;
+        }
+        h2{
+            color:#183B63
+        }
+        code{
+            background:#F3F5F8; padding:3px 
+        }
+        .flow strong{white-space: nowrap;}
+        </style>
+    </head> 
+        <body>
+            <header>
+                <h1>How the Web Works</h1>
+            </header> 
+                    <main> <h2>Client–Server Architecture</h2> 
+                        <p>Client-Server Architecture is a network model in which a client requests services or resources from a server. The server processes the request and sends a response back to the client.</p>
+                        <div class="flow">
+                            <div class="node"><b>Client (device or application)</b><br>sends request to a server</div> 
+                            <strong>⇄ HTTP Protocols ⇄</strong>
+                            <div class="node"><b>Server (software)</b><br>
+                                processes request and provides required resources
+                            </div>
+                        </div>
+                            
+                            <h2>HTTP Request</h2>
+                            <p>
+                                a request sent to the server to access a resource or perform an action. <br><br>
+                                <code>GET /index.html</code>
+                            </p>
+                            <h2>HTTP Response</h2>
+                            a response given back by the server containing status code, headers and a response body(optional).
+                            <p><code>200 OK</code> — request succeeded.</p> 
+                            <p>Inspect real requests in Developer Tools → Network.</p>
+                    </main>
+                    <footer>HTML and CSS Lab</footer>
+        </body>
+</html>
